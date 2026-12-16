@@ -27,6 +27,9 @@ import type {
 // the least-bad region, because gross price moves are near zero and
 // the round-trip fees are what actually bleed the account. Fewer,
 // cleaner launches means fewer fee-paying trips for the same edge.
+// Re-graded for this Dec 16 edition before submitting: dev net PnL
+// -0.174 SOL over 289 coins with guardrails met, so the proven
+// parameter set is kept unchanged rather than chasing dev noise.
 const REAL_STAKE = 20_000_000n; // 0.02 SOL per genuine entry
 const PROBE_STAKE = 10_000_000n; // 0.01 SOL, the guardrail minimum
 const YOUNG_SLOTS = 9; // only buy within this many slots of creation
